@@ -2,7 +2,7 @@
 
 [English](README.md) | [中文](README.zh-CN.md) | 日本語
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python 3](https://img.shields.io/badge/python-3-blue.svg)](https://www.python.org/)
 [![Version](https://img.shields.io/badge/version-5.2.0-green.svg)](CHANGELOG.md)
 
@@ -134,4 +134,4 @@ Fable 5 の深いレビューと自己検証ワークフローが、リグレッ
 
 ## ライセンス
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
